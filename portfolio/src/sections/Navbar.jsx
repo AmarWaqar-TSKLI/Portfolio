@@ -153,6 +153,7 @@ const Navbar = () => {
                   href={social.href}
                   className="text-sm leading-loose tracking-widest uppercase hover:text-white transition-colors duration-300"
                   target="_blank"
+                  rel="noopener noreferrer me"
                 >
                   {"{ "}
                   {social.name}

@@ -51,7 +51,7 @@ When I’m not shipping:
         <img
           ref={imgRef}
           src="images/man.jpg"
-          alt="man"
+          alt="Amar Waqar — Full-Stack Developer and AI Engineer"
           loading="lazy"
           decoding="async"
           width={691}
